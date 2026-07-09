@@ -31,15 +31,6 @@ I enjoy working on projects that require thoughtful backend design, clean archit
 
 I believe good software isn't just about making something work—it's about making it understandable, reliable, and easy to build on.
 
-### 📈 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=emscode-dev&show_icons=true&hide_border=true&cache_seconds=1800" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=emscode-dev&layout=compact&hide_border=true&cache_seconds=1800" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=emscode-dev&hide_border=true" />
-</p>
-
 ### Currently Learning
 * Docker
 * Laravel internals
